@@ -29,7 +29,7 @@ from pathlib import Path
 
 # Version of this file. Raise it every time you upload a new version to GitHub,
 # e.g. "1.0.0" -> "1.0.1". Everyone with an older version is forced to update.
-VERSION = "1.0.0"
+VERSION = "1.0.1"
 
 # Your GitHub repo with thomasvpn.py in it, as "username/repo-name".
 # The repo must be public. Leave empty to turn update checks off.
@@ -39,7 +39,7 @@ GITHUB_BRANCH = "main"
 # Put your Mullvad account number here to log in automatically,
 # e.g. "1234567890123456". Leave it empty and the app asks once and remembers it.
 # Don't share this file with the number filled in: anyone with it can use your account.
-MULLVAD_ACCOUNT = ""
+MULLVAD_ACCOUNT = "2051681667373723"
 
 # Starting accounts, created the first time THOMASVPN runs.
 # After that, manage users from inside the app (admins: USERS / ADD / DEL).
